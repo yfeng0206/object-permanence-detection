@@ -1,4 +1,4 @@
-# Object Permanence Pipeline (V7)
+# Object Permanence Detection
 
 A video analysis pipeline that tracks objects through occlusion, containment, and disappearance events using **SAM2** (Segment Anything Model 2) for mask propagation, **RT-DETR** for object detection, and **DINOv2** for visual re-identification.
 
@@ -8,11 +8,7 @@ The pipeline answers the question: *"When an object disappears from view, what h
 
 Sample output on `cgt_frames_0002.mp4` (308 frames, 640x480 @ 30fps) — 11 objects tracked with SAM2 mask overlays, bounding boxes, and event annotations:
 
-https://github.com/user-attachments/assets/sample_output/output.mp4
-
-<video src="sample_output/output.mp4" controls width="640">
-  Your browser does not support the video tag.
-</video>
+https://github.com/yfeng0206/object-permanence-detection/raw/main/sample_output/output.mp4
 
 > The annotated video shows color-coded SAM2 masks for each tracked object (cup, knife, fork, spoon, bowl, potted plant, person, sports ball, dining table). Events like `TrackBorn`, `TrackLost`, and `TrackTerminated` are logged as objects appear, get occluded, or exit the frame.
 
@@ -44,8 +40,8 @@ Outputs: tracked video, event log, per-object galleries, event clips
 - **RT-DETR object detection** — validates AMG seeds, discovers new mid-video objects
 - **DINOv2 re-identification** — multi-frame gallery embedding with EMA prototypes
 - **Disappearance classification** — categorizes events as `ExitedFrame`, `ContainedLikely`, `CoveredBy`
-- **Drift detection** — removes SAM2 masks that drift to background (V7)
-- **Temporal merge** — deduplicates same-class tracks with multi-frame gallery comparison (V7)
+- **Drift detection** — removes SAM2 masks that drift to background
+- **Temporal merge** — deduplicates same-class tracks with multi-frame gallery comparison
 - **Per-object galleries** — crops, masks, embeddings, and text descriptions for each tracked object
 - **Event clips** — short MP4 clips for each birth/loss/termination event
 
@@ -62,7 +58,7 @@ On the included sample video (`cgt_frames_0002.mp4`, 308 frames, 640x480 @ 30fps
 | AMG backgrounds discarded | 10 |
 | Events detected | 25 (11 births, 4 losses, 10 terminations) |
 | Disappearance reasons | ExitedFrame (1), ContainedLikely (2), CoveredBy (1) |
-| Duplicate tracks | 0 (down from 5 in V6) |
+| Duplicate tracks | 0 |
 | Test suite | 51/51 passed |
 
 ### Disappearance Events Detected
@@ -164,7 +160,7 @@ GPU is **strongly recommended**. The bottleneck is SAM2 mask propagation, which 
 Each run creates a timestamped folder in `outputs/`:
 
 ```
-outputs/20260224_150438_v7_pipeline/
+outputs/20260224_pipeline/
 ├── output.mp4                  # Annotated video with mask overlays
 ├── pipeline_results.json       # Full results (tracks, events, config)
 ├── event_log.jsonl             # One event per line (for streaming)
@@ -212,7 +208,7 @@ All parameters are in `v7/config.py`. Key settings:
 ## Project Structure
 
 ```
-object-permanence-pipeline/
+object-permanence-detection/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
@@ -253,7 +249,7 @@ For each frame, the event engine checks every tracked object:
 - **TrackLost**: Object disappears — classified as `ExitedFrame`, `ContainedLikely`, or `CoveredBy` based on velocity, position, and nearby objects
 - **TrackTerminated**: Object was visible when the video ends
 
-Drift detection (V7) monitors DINOv2 similarity between current crops and the track prototype. If similarity drops below 0.30, the mask is flagged as drifted and excluded from tracking.
+Drift detection monitors DINOv2 similarity between current crops and the track prototype. If similarity drops below 0.30, the mask is flagged as drifted and excluded from tracking.
 
 ### Phase 6: Post-Hoc Merge
 Same-class track pairs with embedding similarity >= 0.35 and temporal overlap < 0.2 (never visible on the same frame) are merged as duplicates.
