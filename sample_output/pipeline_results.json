@@ -1,0 +1,615 @@
+{
+  "video": "cgt_frames_0002.mp4",
+  "timestamp": "20260224_150438",
+  "device": "cpu",
+  "total_frames": 308,
+  "elapsed_sec": 14784.33,
+  "fps": 0.0,
+  "sam_backend": "sam2",
+  "detector": "rtdetr-x",
+  "total_seeds": 11,
+  "seed_frames": [
+    0,
+    4,
+    76,
+    84
+  ],
+  "seeds_from_amg": 7,
+  "seeds_from_detector": 4,
+  "seeds_confirmed": 18,
+  "amg_discarded": 10,
+  "reid_matches": 9,
+  "unique_objects": 11,
+  "raw_tracks": 11,
+  "duplicate_warnings": 0,
+  "temporal_merges_4c": 0,
+  "posthoc_merges_6": 0,
+  "drift_removals": 0,
+  "config": {
+    "sam2_cfg": "configs/sam2.1/sam2.1_hiera_t.yaml",
+    "sam2_checkpoint": "sam2.1_hiera_tiny.pt",
+    "rtdetr_model": "rtdetr-x.pt",
+    "rtdetr_conf": 0.4,
+    "det_stride": 1,
+    "det_confirm_frames": 15,
+    "dino_model": "dinov2_vits14",
+    "dino_stride": 5,
+    "missing_thresh_frames": 15,
+    "reid_embed_thresh": 0.6
+  },
+  "tracks": {
+    "0": {
+      "class": "cup",
+      "first_frame": 0,
+      "last_frame": 307,
+      "frames_seen": 308,
+      "state": "TERMINATED",
+      "seed_frame": 0,
+      "mask_area": 8869,
+      "source": "amg",
+      "confirmed_by_detector": true,
+      "det_confidence": 0.889,
+      "has_prototype": true,
+      "embed_count": 62,
+      "dominant_color_rgb": [
+        50,
+        139,
+        189
+      ],
+      "size_category": "medium",
+      "area_px": 13516,
+      "aspect_ratio": 0.879,
+      "matched_lost_track_id": null,
+      "reid_confidence": 0,
+      "disappearance_reason": null,
+      "ignored": false,
+      "drifted": false,
+      "merged_into": null
+    },
+    "1": {
+      "class": "knife",
+      "first_frame": 0,
+      "last_frame": 307,
+      "frames_seen": 308,
+      "state": "TERMINATED",
+      "seed_frame": 0,
+      "mask_area": 2326,
+      "source": "amg",
+      "confirmed_by_detector": true,
+      "det_confidence": 0.948,
+      "has_prototype": true,
+      "embed_count": 62,
+      "dominant_color_rgb": [
+        156,
+        152,
+        148
+      ],
+      "size_category": "small",
+      "area_px": 5904,
+      "aspect_ratio": 0.285,
+      "matched_lost_track_id": null,
+      "reid_confidence": 0,
+      "disappearance_reason": null,
+      "ignored": false,
+      "drifted": false,
+      "merged_into": null
+    },
+    "4": {
+      "class": "potted plant",
+      "first_frame": 0,
+      "last_frame": 307,
+      "frames_seen": 308,
+      "state": "TERMINATED",
+      "seed_frame": 0,
+      "mask_area": 31794,
+      "source": "amg",
+      "confirmed_by_detector": true,
+      "det_confidence": 0.916,
+      "has_prototype": true,
+      "embed_count": 62,
+      "dominant_color_rgb": [
+        100,
+        128,
+        56
+      ],
+      "size_category": "large",
+      "area_px": 59860,
+      "aspect_ratio": 1.424,
+      "matched_lost_track_id": null,
+      "reid_confidence": 0,
+      "disappearance_reason": null,
+      "ignored": false,
+      "drifted": false,
+      "merged_into": null
+    },
+    "5": {
+      "class": "bowl",
+      "first_frame": 0,
+      "last_frame": 307,
+      "frames_seen": 308,
+      "state": "TERMINATED",
+      "seed_frame": 0,
+      "mask_area": 7836,
+      "source": "amg",
+      "confirmed_by_detector": true,
+      "det_confidence": 0.512,
+      "has_prototype": true,
+      "embed_count": 62,
+      "dominant_color_rgb": [
+        133,
+        148,
+        137
+      ],
+      "size_category": "medium",
+      "area_px": 11664,
+      "aspect_ratio": 1.0,
+      "matched_lost_track_id": null,
+      "reid_confidence": 0,
+      "disappearance_reason": null,
+      "ignored": false,
+      "drifted": false,
+      "merged_into": null
+    },
+    "6": {
+      "class": "fork",
+      "first_frame": 0,
+      "last_frame": 307,
+      "frames_seen": 308,
+      "state": "TERMINATED",
+      "seed_frame": 0,
+      "mask_area": 3141,
+      "source": "amg",
+      "confirmed_by_detector": true,
+      "det_confidence": 0.945,
+      "has_prototype": true,
+      "embed_count": 62,
+      "dominant_color_rgb": [
+        167,
+        160,
+        154
+      ],
+      "size_category": "small",
+      "area_px": 6048,
+      "aspect_ratio": 5.906,
+      "matched_lost_track_id": null,
+      "reid_confidence": 0,
+      "disappearance_reason": null,
+      "ignored": false,
+      "drifted": false,
+      "merged_into": null
+    },
+    "8": {
+      "class": "spoon",
+      "first_frame": 0,
+      "last_frame": 307,
+      "frames_seen": 308,
+      "state": "TERMINATED",
+      "seed_frame": 0,
+      "mask_area": 3888,
+      "source": "amg",
+      "confirmed_by_detector": true,
+      "det_confidence": 0.958,
+      "has_prototype": true,
+      "embed_count": 62,
+      "dominant_color_rgb": [
+        193,
+        185,
+        180
+      ],
+      "size_category": "medium",
+      "area_px": 8385,
+      "aspect_ratio": 4.535,
+      "matched_lost_track_id": null,
+      "reid_confidence": 0,
+      "disappearance_reason": null,
+      "ignored": false,
+      "drifted": false,
+      "merged_into": null
+    },
+    "9": {
+      "class": "cup",
+      "first_frame": 0,
+      "last_frame": 307,
+      "frames_seen": 298,
+      "state": "TERMINATED",
+      "seed_frame": 0,
+      "mask_area": 3626,
+      "source": "amg",
+      "confirmed_by_detector": true,
+      "det_confidence": 0.608,
+      "has_prototype": true,
+      "embed_count": 60,
+      "dominant_color_rgb": [
+        179,
+        176,
+        170
+      ],
+      "size_category": "small",
+      "area_px": 4896,
+      "aspect_ratio": 1.059,
+      "matched_lost_track_id": null,
+      "reid_confidence": 0,
+      "disappearance_reason": null,
+      "ignored": false,
+      "drifted": false,
+      "merged_into": null
+    },
+    "10": {
+      "class": "person",
+      "first_frame": 4,
+      "last_frame": 307,
+      "frames_seen": 270,
+      "state": "TERMINATED",
+      "seed_frame": 4,
+      "mask_area": 18353,
+      "source": "detector",
+      "confirmed_by_detector": true,
+      "det_confidence": 0.894,
+      "has_prototype": true,
+      "embed_count": 54,
+      "dominant_color_rgb": [
+        172,
+        130,
+        110
+      ],
+      "size_category": "large",
+      "area_px": 51051,
+      "aspect_ratio": 1.46,
+      "matched_lost_track_id": null,
+      "reid_confidence": 0,
+      "disappearance_reason": "ExitedFrame",
+      "ignored": false,
+      "drifted": false,
+      "merged_into": null
+    },
+    "11": {
+      "class": "sports ball",
+      "first_frame": 84,
+      "last_frame": 289,
+      "frames_seen": 63,
+      "state": "LOST",
+      "seed_frame": 84,
+      "mask_area": 422,
+      "source": "detector",
+      "confirmed_by_detector": true,
+      "det_confidence": 0.816,
+      "has_prototype": true,
+      "embed_count": 13,
+      "dominant_color_rgb": [
+        142,
+        75,
+        75
+      ],
+      "size_category": "small",
+      "area_px": 2242,
+      "aspect_ratio": 1.553,
+      "matched_lost_track_id": null,
+      "reid_confidence": 0,
+      "disappearance_reason": "CoveredBy",
+      "ignored": false,
+      "drifted": false,
+      "merged_into": null
+    },
+    "12": {
+      "class": "spoon",
+      "first_frame": 76,
+      "last_frame": 307,
+      "frames_seen": 189,
+      "state": "TERMINATED",
+      "seed_frame": 76,
+      "mask_area": 509,
+      "source": "detector",
+      "confirmed_by_detector": true,
+      "det_confidence": 0.462,
+      "has_prototype": true,
+      "embed_count": 38,
+      "dominant_color_rgb": [
+        190,
+        186,
+        181
+      ],
+      "size_category": "small",
+      "area_px": 728,
+      "aspect_ratio": 0.929,
+      "matched_lost_track_id": null,
+      "reid_confidence": 0,
+      "disappearance_reason": "ContainedLikely",
+      "ignored": false,
+      "drifted": false,
+      "merged_into": null
+    },
+    "13": {
+      "class": "dining table",
+      "first_frame": 0,
+      "last_frame": 307,
+      "frames_seen": 308,
+      "state": "TERMINATED",
+      "seed_frame": 0,
+      "mask_area": 301936,
+      "source": "detector",
+      "confirmed_by_detector": true,
+      "det_confidence": 0.923,
+      "has_prototype": true,
+      "embed_count": 62,
+      "dominant_color_rgb": [
+        80,
+        79,
+        68
+      ],
+      "size_category": "large",
+      "area_px": 306081,
+      "aspect_ratio": 1.334,
+      "matched_lost_track_id": null,
+      "reid_confidence": 0,
+      "disappearance_reason": null,
+      "ignored": false,
+      "drifted": false,
+      "merged_into": null
+    }
+  },
+  "event_summary": {
+    "TrackBorn": 11,
+    "TrackLost": 4,
+    "TrackTerminated": 10
+  },
+  "disappearance_reasons": {
+    "ExitedFrame": 1,
+    "ContainedLikely": 2,
+    "CoveredBy": 1
+  },
+  "events": [
+    {
+      "event": "TrackBorn",
+      "frame": 0,
+      "track_id": 0,
+      "class": "cup"
+    },
+    {
+      "event": "TrackBorn",
+      "frame": 0,
+      "track_id": 1,
+      "class": "knife"
+    },
+    {
+      "event": "TrackBorn",
+      "frame": 0,
+      "track_id": 4,
+      "class": "potted plant"
+    },
+    {
+      "event": "TrackBorn",
+      "frame": 0,
+      "track_id": 5,
+      "class": "bowl"
+    },
+    {
+      "event": "TrackBorn",
+      "frame": 0,
+      "track_id": 6,
+      "class": "fork"
+    },
+    {
+      "event": "TrackBorn",
+      "frame": 0,
+      "track_id": 8,
+      "class": "spoon"
+    },
+    {
+      "event": "TrackBorn",
+      "frame": 0,
+      "track_id": 9,
+      "class": "cup"
+    },
+    {
+      "event": "TrackBorn",
+      "frame": 0,
+      "track_id": 13,
+      "class": "dining table"
+    },
+    {
+      "event": "TrackBorn",
+      "frame": 4,
+      "track_id": 10,
+      "class": "person"
+    },
+    {
+      "event": "TrackBorn",
+      "frame": 76,
+      "track_id": 12,
+      "class": "spoon"
+    },
+    {
+      "event": "TrackBorn",
+      "frame": 84,
+      "track_id": 11,
+      "class": "sports ball"
+    },
+    {
+      "event": "TrackLost",
+      "frame": 100,
+      "track_id": 10,
+      "class": "person",
+      "reason": "ExitedFrame",
+      "details": {
+        "last_bbox": [
+          469,
+          0,
+          633,
+          18
+        ],
+        "velocity": [
+          27.5,
+          -6.0
+        ],
+        "nearby_tracks": [
+          0,
+          4,
+          13
+        ],
+        "color": [
+          133,
+          94,
+          86
+        ],
+        "size": "small"
+      }
+    },
+    {
+      "event": "TrackLost",
+      "frame": 126,
+      "track_id": 11,
+      "class": "sports ball",
+      "reason": "ContainedLikely",
+      "details": {
+        "last_bbox": [
+          421,
+          124,
+          468,
+          141
+        ],
+        "velocity": [
+          -3.0,
+          2.0
+        ],
+        "nearby_tracks": [
+          0,
+          4,
+          9,
+          10,
+          13
+        ],
+        "color": [
+          96,
+          63,
+          69
+        ],
+        "size": "small"
+      }
+    },
+    {
+      "event": "TrackLost",
+      "frame": 296,
+      "track_id": 12,
+      "class": "spoon",
+      "reason": "ContainedLikely",
+      "details": {
+        "last_bbox": [
+          374,
+          184,
+          386,
+          195
+        ],
+        "velocity": [
+          2.5,
+          7.0
+        ],
+        "nearby_tracks": [
+          0,
+          9,
+          10,
+          11,
+          13
+        ],
+        "color": [
+          171,
+          162,
+          154
+        ],
+        "size": "small"
+      }
+    },
+    {
+      "event": "TrackLost",
+      "frame": 304,
+      "track_id": 11,
+      "class": "sports ball",
+      "reason": "CoveredBy",
+      "details": {
+        "last_bbox": [
+          351,
+          256,
+          408,
+          268
+        ],
+        "velocity": [
+          1.5,
+          2.5
+        ],
+        "nearby_tracks": [
+          0,
+          1,
+          9,
+          10,
+          12,
+          13
+        ],
+        "color": [
+          142,
+          75,
+          75
+        ],
+        "size": "small"
+      }
+    },
+    {
+      "event": "TrackTerminated",
+      "frame": 307,
+      "track_id": 0,
+      "class": "cup"
+    },
+    {
+      "event": "TrackTerminated",
+      "frame": 307,
+      "track_id": 1,
+      "class": "knife"
+    },
+    {
+      "event": "TrackTerminated",
+      "frame": 307,
+      "track_id": 4,
+      "class": "potted plant"
+    },
+    {
+      "event": "TrackTerminated",
+      "frame": 307,
+      "track_id": 5,
+      "class": "bowl"
+    },
+    {
+      "event": "TrackTerminated",
+      "frame": 307,
+      "track_id": 6,
+      "class": "fork"
+    },
+    {
+      "event": "TrackTerminated",
+      "frame": 307,
+      "track_id": 8,
+      "class": "spoon"
+    },
+    {
+      "event": "TrackTerminated",
+      "frame": 307,
+      "track_id": 9,
+      "class": "cup"
+    },
+    {
+      "event": "TrackTerminated",
+      "frame": 307,
+      "track_id": 10,
+      "class": "person"
+    },
+    {
+      "event": "TrackTerminated",
+      "frame": 307,
+      "track_id": 12,
+      "class": "spoon"
+    },
+    {
+      "event": "TrackTerminated",
+      "frame": 307,
+      "track_id": 13,
+      "class": "dining table"
+    }
+  ]
+}

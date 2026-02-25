@@ -1,0 +1,25 @@
+{"event": "TrackBorn", "frame": 0, "track_id": 0, "class": "cup"}
+{"event": "TrackBorn", "frame": 0, "track_id": 1, "class": "knife"}
+{"event": "TrackBorn", "frame": 0, "track_id": 4, "class": "potted plant"}
+{"event": "TrackBorn", "frame": 0, "track_id": 5, "class": "bowl"}
+{"event": "TrackBorn", "frame": 0, "track_id": 6, "class": "fork"}
+{"event": "TrackBorn", "frame": 0, "track_id": 8, "class": "spoon"}
+{"event": "TrackBorn", "frame": 0, "track_id": 9, "class": "cup"}
+{"event": "TrackBorn", "frame": 0, "track_id": 13, "class": "dining table"}
+{"event": "TrackBorn", "frame": 4, "track_id": 10, "class": "person"}
+{"event": "TrackBorn", "frame": 76, "track_id": 12, "class": "spoon"}
+{"event": "TrackBorn", "frame": 84, "track_id": 11, "class": "sports ball"}
+{"event": "TrackLost", "frame": 100, "track_id": 10, "class": "person", "reason": "ExitedFrame", "details": {"last_bbox": [469, 0, 633, 18], "velocity": [27.5, -6.0], "nearby_tracks": [0, 4, 13], "color": [133, 94, 86], "size": "small"}}
+{"event": "TrackLost", "frame": 126, "track_id": 11, "class": "sports ball", "reason": "ContainedLikely", "details": {"last_bbox": [421, 124, 468, 141], "velocity": [-3.0, 2.0], "nearby_tracks": [0, 4, 9, 10, 13], "color": [96, 63, 69], "size": "small"}}
+{"event": "TrackLost", "frame": 296, "track_id": 12, "class": "spoon", "reason": "ContainedLikely", "details": {"last_bbox": [374, 184, 386, 195], "velocity": [2.5, 7.0], "nearby_tracks": [0, 9, 10, 11, 13], "color": [171, 162, 154], "size": "small"}}
+{"event": "TrackLost", "frame": 304, "track_id": 11, "class": "sports ball", "reason": "CoveredBy", "details": {"last_bbox": [351, 256, 408, 268], "velocity": [1.5, 2.5], "nearby_tracks": [0, 1, 9, 10, 12, 13], "color": [142, 75, 75], "size": "small"}}
+{"event": "TrackTerminated", "frame": 307, "track_id": 0, "class": "cup"}
+{"event": "TrackTerminated", "frame": 307, "track_id": 1, "class": "knife"}
+{"event": "TrackTerminated", "frame": 307, "track_id": 4, "class": "potted plant"}
+{"event": "TrackTerminated", "frame": 307, "track_id": 5, "class": "bowl"}
+{"event": "TrackTerminated", "frame": 307, "track_id": 6, "class": "fork"}
+{"event": "TrackTerminated", "frame": 307, "track_id": 8, "class": "spoon"}
+{"event": "TrackTerminated", "frame": 307, "track_id": 9, "class": "cup"}
+{"event": "TrackTerminated", "frame": 307, "track_id": 10, "class": "person"}
+{"event": "TrackTerminated", "frame": 307, "track_id": 12, "class": "spoon"}
+{"event": "TrackTerminated", "frame": 307, "track_id": 13, "class": "dining table"}
