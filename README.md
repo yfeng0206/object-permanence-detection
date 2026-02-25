@@ -4,6 +4,18 @@ A video analysis pipeline that tracks objects through occlusion, containment, an
 
 The pipeline answers the question: *"When an object disappears from view, what happened to it?"* — was it contained in a cup, covered by a hand, or did it exit the frame?
 
+## Demo
+
+Sample output on `cgt_frames_0002.mp4` (308 frames, 640x480 @ 30fps) — 11 objects tracked with SAM2 mask overlays, bounding boxes, and event annotations:
+
+https://github.com/user-attachments/assets/sample_output/output.mp4
+
+<video src="sample_output/output.mp4" controls width="640">
+  Your browser does not support the video tag.
+</video>
+
+> The annotated video shows color-coded SAM2 masks for each tracked object (cup, knife, fork, spoon, bowl, potted plant, person, sports ball, dining table). Events like `TrackBorn`, `TrackLost`, and `TrackTerminated` are logged as objects appear, get occluded, or exit the frame.
+
 ## Pipeline Architecture
 
 ```
