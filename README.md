@@ -1,8 +1,8 @@
 # Object Permanence Detection
 
-A video analysis pipeline that tracks objects through occlusion, containment, and disappearance events using **SAM2** (Segment Anything Model 2) for mask propagation, **RT-DETR** for object detection, and **DINOv2** for visual re-identification.
+A video analysis pipeline that detects **object permanence anomalies** — physically impossible events like a red ball going into a cup but a yellow ball coming out, or objects appearing from empty containers.
 
-The pipeline answers the question: *"When an object disappears from view, what happened to it?"* — was it contained in a cup, covered by a hand, or did it exit the frame?
+The pipeline tracks objects through occlusion, containment, and disappearance using **SAM2** for mask propagation, **RT-DETR** for detection, and **DINOv2** for re-identification, then generates a narrative event log that an LLM evaluates for violations of object permanence.
 
 ## Demo
 
@@ -263,6 +263,8 @@ object-permanence-detection/
 ├── data/videos/          # Input videos
 ├── models/               # Model weights (gitignored)
 ├── outputs/              # Pipeline outputs (gitignored)
+├── prompts/              # LLM evaluation prompts
+│   └── object_permanence_eval.txt
 ├── sample_output/        # Pre-computed sample results
 │   ├── output.mp4
 │   ├── pipeline_results.json
@@ -284,6 +286,30 @@ object-permanence-detection/
     ├── run.py             # CLI entry point
     └── test_pipeline.py   # End-to-end test suite
 ```
+
+## LLM Evaluation: Object Permanence Violation Detection
+
+The narrative event log is designed to be fed directly to an LLM to detect **object permanence violations** — events that are physically impossible, such as a red ball going into a cup but a yellow ball coming out.
+
+A few-shot evaluation prompt is included at `prompts/object_permanence_eval.txt`. To use it:
+
+```bash
+# Concatenate the prompt with your narrative log and send to an LLM
+cat prompts/object_permanence_eval.txt sample_output/event_log_narrative.txt
+```
+
+The prompt instructs the LLM to check for four types of violations:
+
+| Violation Type | Example | Severity |
+|---------------|---------|----------|
+| `identity_mismatch` | Red ball goes into cup, blue ball comes out | error |
+| `unexplained_appearance` | Object appears from a container nothing was placed into | error |
+| `unexplained_disappearance` | Object goes into container and never comes back | warning |
+| `impossible_event` | Object in two places at once | error |
+
+If all events are physically consistent, the LLM reports `PASS`.
+
+For the sample video, the expected result is PASS — the sports ball goes into a cup, and the same sports ball comes back out of that same cup.
 
 ## How It Works
 
