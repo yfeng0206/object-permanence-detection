@@ -1,0 +1,52 @@
+{
+  "track_id": 9,
+  "class_name": "cup",
+  "description": "A small, rectangular, light gray cup",
+  "state": "TERMINATED",
+  "source": "amg",
+  "confirmed_by_detector": true,
+  "det_confidence": 0.608,
+  "dominant_color_rgb": [
+    179,
+    176,
+    170
+  ],
+  "dominant_color_name": "light gray",
+  "dominant_colors": [
+    {
+      "rgb": [
+        154,
+        149,
+        142
+      ],
+      "name": "gray",
+      "fraction": 0.551
+    },
+    {
+      "rgb": [
+        213,
+        213,
+        207
+      ],
+      "name": "light gray",
+      "fraction": 0.449
+    }
+  ],
+  "shape_descriptor": {
+    "shape": "rectangular",
+    "circularity": 0.456,
+    "solidity": 0.847,
+    "aspect_ratio": 0.945
+  },
+  "size_category": "small",
+  "area_px": 4896,
+  "mask_area": 3626,
+  "first_frame": 0,
+  "last_frame": 307,
+  "frames_seen": 298,
+  "disappearance_reason": null,
+  "disappearance_other_id": null,
+  "matched_lost_track_id": null,
+  "reid_confidence": 0,
+  "merged_into": null
+}

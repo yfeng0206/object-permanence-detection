@@ -1,0 +1,52 @@
+{
+  "track_id": 11,
+  "class_name": "person",
+  "description": "A large, irregular, gray person",
+  "state": "TERMINATED",
+  "source": "detector",
+  "confirmed_by_detector": true,
+  "det_confidence": 0.894,
+  "dominant_color_rgb": [
+    181,
+    134,
+    111
+  ],
+  "dominant_color_name": "gray",
+  "dominant_colors": [
+    {
+      "rgb": [
+        201,
+        151,
+        125
+      ],
+      "name": "tan",
+      "fraction": 0.661
+    },
+    {
+      "rgb": [
+        146,
+        105,
+        87
+      ],
+      "name": "gray",
+      "fraction": 0.339
+    }
+  ],
+  "shape_descriptor": {
+    "shape": "irregular",
+    "circularity": 0.303,
+    "solidity": 0.645,
+    "aspect_ratio": 1.085
+  },
+  "size_category": "large",
+  "area_px": 38352,
+  "mask_area": 12921,
+  "first_frame": 4,
+  "last_frame": 307,
+  "frames_seen": 279,
+  "disappearance_reason": "ExitedFrame",
+  "disappearance_other_id": null,
+  "matched_lost_track_id": null,
+  "reid_confidence": 0,
+  "merged_into": null
+}

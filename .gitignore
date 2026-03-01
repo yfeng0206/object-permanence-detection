@@ -18,6 +18,9 @@ models/*.safetensors
 outputs/
 _temp_frames/
 
+# Development version folder (src/ is canonical)
+v8/
+
 # Environment
 .env
 .venv/

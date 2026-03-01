@@ -1,0 +1,52 @@
+{
+  "track_id": 6,
+  "class_name": "fork",
+  "description": "A small, elongated, tan fork",
+  "state": "TERMINATED",
+  "source": "amg",
+  "confirmed_by_detector": true,
+  "det_confidence": 0.945,
+  "dominant_color_rgb": [
+    167,
+    160,
+    154
+  ],
+  "dominant_color_name": "tan",
+  "dominant_colors": [
+    {
+      "rgb": [
+        207,
+        200,
+        194
+      ],
+      "name": "light gray",
+      "fraction": 0.57
+    },
+    {
+      "rgb": [
+        112,
+        105,
+        101
+      ],
+      "name": "gray",
+      "fraction": 0.43
+    }
+  ],
+  "shape_descriptor": {
+    "shape": "elongated",
+    "circularity": 0.206,
+    "solidity": 0.663,
+    "aspect_ratio": 5.758
+  },
+  "size_category": "small",
+  "area_px": 6048,
+  "mask_area": 3141,
+  "first_frame": 0,
+  "last_frame": 307,
+  "frames_seen": 308,
+  "disappearance_reason": null,
+  "disappearance_other_id": null,
+  "matched_lost_track_id": null,
+  "reid_confidence": 0,
+  "merged_into": null
+}

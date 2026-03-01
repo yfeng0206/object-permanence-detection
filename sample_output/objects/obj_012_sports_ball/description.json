@@ -1,0 +1,52 @@
+{
+  "track_id": 12,
+  "class_name": "sports ball",
+  "description": "A small, rectangular, brown sports ball",
+  "state": "LOST",
+  "source": "detector",
+  "confirmed_by_detector": true,
+  "det_confidence": 0.816,
+  "dominant_color_rgb": [
+    159,
+    78,
+    76
+  ],
+  "dominant_color_name": "brown",
+  "dominant_colors": [
+    {
+      "rgb": [
+        144,
+        42,
+        46
+      ],
+      "name": "brown",
+      "fraction": 0.688
+    },
+    {
+      "rgb": [
+        192,
+        152,
+        139
+      ],
+      "name": "tan",
+      "fraction": 0.312
+    }
+  ],
+  "shape_descriptor": {
+    "shape": "rectangular",
+    "circularity": 0.685,
+    "solidity": 0.897,
+    "aspect_ratio": 1.541
+  },
+  "size_category": "small",
+  "area_px": 2016,
+  "mask_area": 350,
+  "first_frame": 84,
+  "last_frame": 288,
+  "frames_seen": 61,
+  "disappearance_reason": "ContainedLikely",
+  "disappearance_other_id": 9,
+  "matched_lost_track_id": null,
+  "reid_confidence": 0,
+  "merged_into": null
+}

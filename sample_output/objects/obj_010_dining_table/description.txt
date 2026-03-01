@@ -1,0 +1,22 @@
+# Object #10: A large, rectangular, dark gray dining table
+
+## Appearance
+
+- **Primary color**: dark gray
+- **Colors**: dark gray (64%), gray (36%)
+- **Shape**: rectangular (circularity=0.66, solidity=0.98)
+- **Size**: large (306081 px)
+
+## Detection
+
+- **Class**: dining table
+- **Source**: detector
+- **Confirmed by detector**: True
+- **Confidence**: 0.923
+
+## Lifecycle
+
+- **First seen**: frame 0
+- **Last seen**: frame 307
+- **Frames observed**: 308
+- **Final state**: TERMINATED

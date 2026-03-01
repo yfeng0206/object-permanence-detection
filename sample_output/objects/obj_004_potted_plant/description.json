@@ -1,0 +1,52 @@
+{
+  "track_id": 4,
+  "class_name": "potted plant",
+  "description": "A large, irregular, olive potted plant",
+  "state": "TERMINATED",
+  "source": "amg",
+  "confirmed_by_detector": true,
+  "det_confidence": 0.916,
+  "dominant_color_rgb": [
+    100,
+    128,
+    56
+  ],
+  "dominant_color_name": "olive",
+  "dominant_colors": [
+    {
+      "rgb": [
+        73,
+        104,
+        32
+      ],
+      "name": "dark gray",
+      "fraction": 0.68
+    },
+    {
+      "rgb": [
+        161,
+        183,
+        108
+      ],
+      "name": "tan",
+      "fraction": 0.32
+    }
+  ],
+  "shape_descriptor": {
+    "shape": "irregular",
+    "circularity": 0.222,
+    "solidity": 0.688,
+    "aspect_ratio": 1.422
+  },
+  "size_category": "large",
+  "area_px": 59860,
+  "mask_area": 31794,
+  "first_frame": 0,
+  "last_frame": 307,
+  "frames_seen": 308,
+  "disappearance_reason": null,
+  "disappearance_other_id": null,
+  "matched_lost_track_id": null,
+  "reid_confidence": 0,
+  "merged_into": null
+}

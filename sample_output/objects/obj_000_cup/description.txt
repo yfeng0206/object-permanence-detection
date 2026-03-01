@@ -1,0 +1,22 @@
+# Object #0: A medium, rectangular, teal cup
+
+## Appearance
+
+- **Primary color**: teal
+- **Colors**: light blue (50%), teal (50%)
+- **Shape**: rectangular (circularity=0.62, solidity=0.86)
+- **Size**: medium (13516 px)
+
+## Detection
+
+- **Class**: cup
+- **Source**: amg
+- **Confirmed by detector**: True
+- **Confidence**: 0.889
+
+## Lifecycle
+
+- **First seen**: frame 0
+- **Last seen**: frame 307
+- **Frames observed**: 308
+- **Final state**: TERMINATED

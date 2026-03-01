@@ -1,0 +1,22 @@
+# Object #13: A medium, rectangular, gray bowl
+
+## Appearance
+
+- **Primary color**: gray
+- **Colors**: dark gray (55%), light gray (45%)
+- **Shape**: rectangular (circularity=0.61, solidity=0.89)
+- **Size**: medium (17024 px)
+
+## Detection
+
+- **Class**: bowl
+- **Source**: detector
+- **Confirmed by detector**: True
+- **Confidence**: 0.849
+
+## Lifecycle
+
+- **First seen**: frame 128
+- **Last seen**: frame 307
+- **Frames observed**: 180
+- **Final state**: TERMINATED

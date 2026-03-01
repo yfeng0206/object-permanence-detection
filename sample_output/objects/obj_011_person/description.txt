@@ -1,0 +1,23 @@
+# Object #11: A large, irregular, gray person
+
+## Appearance
+
+- **Primary color**: gray
+- **Colors**: tan (66%), gray (34%)
+- **Shape**: irregular (circularity=0.30, solidity=0.65)
+- **Size**: large (38352 px)
+
+## Detection
+
+- **Class**: person
+- **Source**: detector
+- **Confirmed by detector**: True
+- **Confidence**: 0.894
+
+## Lifecycle
+
+- **First seen**: frame 4
+- **Last seen**: frame 307
+- **Frames observed**: 279
+- **Final state**: TERMINATED
+- **Disappearance**: ExitedFrame

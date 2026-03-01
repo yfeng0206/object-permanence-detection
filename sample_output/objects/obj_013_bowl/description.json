@@ -1,0 +1,52 @@
+{
+  "track_id": 13,
+  "class_name": "bowl",
+  "description": "A medium, rectangular, gray bowl",
+  "state": "TERMINATED",
+  "source": "detector",
+  "confirmed_by_detector": true,
+  "det_confidence": 0.849,
+  "dominant_color_rgb": [
+    124,
+    140,
+    120
+  ],
+  "dominant_color_name": "gray",
+  "dominant_colors": [
+    {
+      "rgb": [
+        81,
+        109,
+        86
+      ],
+      "name": "dark gray",
+      "fraction": 0.553
+    },
+    {
+      "rgb": [
+        176,
+        178,
+        161
+      ],
+      "name": "light gray",
+      "fraction": 0.447
+    }
+  ],
+  "shape_descriptor": {
+    "shape": "rectangular",
+    "circularity": 0.607,
+    "solidity": 0.892,
+    "aspect_ratio": 1.039
+  },
+  "size_category": "medium",
+  "area_px": 17024,
+  "mask_area": 11395,
+  "first_frame": 128,
+  "last_frame": 307,
+  "frames_seen": 180,
+  "disappearance_reason": null,
+  "disappearance_other_id": null,
+  "matched_lost_track_id": null,
+  "reid_confidence": 0,
+  "merged_into": null
+}

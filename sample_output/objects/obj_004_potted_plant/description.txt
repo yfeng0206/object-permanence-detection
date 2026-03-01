@@ -1,0 +1,22 @@
+# Object #4: A large, irregular, olive potted plant
+
+## Appearance
+
+- **Primary color**: olive
+- **Colors**: dark gray (68%), tan (32%)
+- **Shape**: irregular (circularity=0.22, solidity=0.69)
+- **Size**: large (59860 px)
+
+## Detection
+
+- **Class**: potted plant
+- **Source**: amg
+- **Confirmed by detector**: True
+- **Confidence**: 0.916
+
+## Lifecycle
+
+- **First seen**: frame 0
+- **Last seen**: frame 307
+- **Frames observed**: 308
+- **Final state**: TERMINATED

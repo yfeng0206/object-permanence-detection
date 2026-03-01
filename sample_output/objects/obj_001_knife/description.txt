@@ -1,0 +1,22 @@
+# Object #1: A small, elongated, gray knife
+
+## Appearance
+
+- **Primary color**: gray
+- **Colors**: tan (91%), dark gray (9%)
+- **Shape**: elongated (circularity=0.25, solidity=0.90)
+- **Size**: small (5904 px)
+
+## Detection
+
+- **Class**: knife
+- **Source**: amg
+- **Confirmed by detector**: True
+- **Confidence**: 0.948
+
+## Lifecycle
+
+- **First seen**: frame 0
+- **Last seen**: frame 307
+- **Frames observed**: 308
+- **Final state**: TERMINATED

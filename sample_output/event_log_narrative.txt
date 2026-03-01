@@ -1,0 +1,41 @@
+# Object Permanence — Narrative Event Log
+
+## Scene Objects
+
+- **Track #0**: A medium, rectangular, teal cup (frames 0–307, 308 observations)
+- **Track #1**: A small, elongated, gray knife (frames 0–307, 308 observations)
+- **Track #4**: A large, irregular, olive potted plant (frames 0–307, 308 observations)
+- **Track #6**: A small, elongated, tan fork (frames 0–307, 308 observations)
+- **Track #8**: A medium, elongated, light gray spoon (frames 0–307, 308 observations)
+- **Track #9**: A small, rectangular, light gray cup (frames 0–307, 298 observations)
+- **Track #10**: A large, rectangular, dark gray dining table (frames 0–307, 308 observations)
+- **Track #11**: A large, irregular, gray person (frames 4–307, 279 observations)
+- **Track #12**: A small, rectangular, brown sports ball (frames 84–288, 61 observations)
+- **Track #13**: A medium, rectangular, gray bowl (frames 128–307, 180 observations)
+
+## Event Timeline
+
+- at 0.0s (frame 0): A medium, rectangular, teal cup (track #0) appeared in the scene.
+- at 0.0s (frame 0): A small, elongated, gray knife (track #1) appeared in the scene.
+- at 0.0s (frame 0): A large, irregular, olive potted plant (track #4) appeared in the scene.
+- at 0.0s (frame 0): A small, elongated, tan fork (track #6) appeared in the scene.
+- at 0.0s (frame 0): A medium, elongated, light gray spoon (track #8) appeared in the scene.
+- at 0.0s (frame 0): A small, rectangular, light gray cup (track #9) appeared in the scene.
+- at 0.0s (frame 0): A large, rectangular, dark gray dining table (track #10) appeared in the scene.
+- at 0.1s (frame 4): A large, irregular, gray person (track #11) appeared in the scene.
+- at 2.8s (frame 84): A small, rectangular, brown sports ball (track #12) appeared in the scene.
+- at 3.4s (frame 101): the large, irregular, gray person (track #11) exited the frame, moving upward and to the right.
+- at 3.5s (frame 104): the large, irregular, gray person (track #11) reappeared, after 3 frames, after ExitedFrame.
+- at 4.2s (frame 126): the small, rectangular, brown sports ball (track #12) was likely placed into the medium, rectangular, teal cup (track #0).
+- at 4.3s (frame 128): A medium, rectangular, gray bowl (track #13) appeared in the scene.
+- at 8.5s (frame 255): the small, rectangular, brown sports ball (track #12) reappeared, after 129 frames, previously contained in the medium, rectangular, teal cup (track #0).
+- at 10.1s (frame 303): the small, rectangular, brown sports ball (track #12) was likely placed into the small, rectangular, light gray cup (track #9).
+- at 10.2s (frame 307): the medium, rectangular, teal cup (track #0) tracking ended after 308 frames.
+- at 10.2s (frame 307): the small, elongated, gray knife (track #1) tracking ended after 308 frames.
+- at 10.2s (frame 307): the large, irregular, olive potted plant (track #4) tracking ended after 308 frames.
+- at 10.2s (frame 307): the small, elongated, tan fork (track #6) tracking ended after 308 frames.
+- at 10.2s (frame 307): the medium, elongated, light gray spoon (track #8) tracking ended after 308 frames.
+- at 10.2s (frame 307): the small, rectangular, light gray cup (track #9) tracking ended after 298 frames.
+- at 10.2s (frame 307): the large, rectangular, dark gray dining table (track #10) tracking ended after 308 frames.
+- at 10.2s (frame 307): the large, irregular, gray person (track #11) tracking ended after 279 frames.
+- at 10.2s (frame 307): the medium, rectangular, gray bowl (track #13) tracking ended after 180 frames.

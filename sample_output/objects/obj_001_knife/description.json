@@ -1,0 +1,52 @@
+{
+  "track_id": 1,
+  "class_name": "knife",
+  "description": "A small, elongated, gray knife",
+  "state": "TERMINATED",
+  "source": "amg",
+  "confirmed_by_detector": true,
+  "det_confidence": 0.948,
+  "dominant_color_rgb": [
+    156,
+    152,
+    148
+  ],
+  "dominant_color_name": "gray",
+  "dominant_colors": [
+    {
+      "rgb": [
+        163,
+        159,
+        155
+      ],
+      "name": "tan",
+      "fraction": 0.906
+    },
+    {
+      "rgb": [
+        83,
+        81,
+        78
+      ],
+      "name": "dark gray",
+      "fraction": 0.094
+    }
+  ],
+  "shape_descriptor": {
+    "shape": "elongated",
+    "circularity": 0.254,
+    "solidity": 0.901,
+    "aspect_ratio": 0.29
+  },
+  "size_category": "small",
+  "area_px": 5904,
+  "mask_area": 2326,
+  "first_frame": 0,
+  "last_frame": 307,
+  "frames_seen": 308,
+  "disappearance_reason": null,
+  "disappearance_other_id": null,
+  "matched_lost_track_id": null,
+  "reid_confidence": 0,
+  "merged_into": null
+}

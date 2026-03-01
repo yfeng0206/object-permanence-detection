@@ -1,0 +1,52 @@
+{
+  "track_id": 10,
+  "class_name": "dining table",
+  "description": "A large, rectangular, dark gray dining table",
+  "state": "TERMINATED",
+  "source": "detector",
+  "confirmed_by_detector": true,
+  "det_confidence": 0.923,
+  "dominant_color_rgb": [
+    80,
+    79,
+    68
+  ],
+  "dominant_color_name": "dark gray",
+  "dominant_colors": [
+    {
+      "rgb": [
+        47,
+        47,
+        40
+      ],
+      "name": "dark gray",
+      "fraction": 0.64
+    },
+    {
+      "rgb": [
+        141,
+        141,
+        125
+      ],
+      "name": "gray",
+      "fraction": 0.36
+    }
+  ],
+  "shape_descriptor": {
+    "shape": "rectangular",
+    "circularity": 0.656,
+    "solidity": 0.985,
+    "aspect_ratio": 1.333
+  },
+  "size_category": "large",
+  "area_px": 306081,
+  "mask_area": 301936,
+  "first_frame": 0,
+  "last_frame": 307,
+  "frames_seen": 308,
+  "disappearance_reason": null,
+  "disappearance_other_id": null,
+  "matched_lost_track_id": null,
+  "reid_confidence": 0,
+  "merged_into": null
+}

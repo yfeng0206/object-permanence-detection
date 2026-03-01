@@ -1,0 +1,22 @@
+# Object #9: A small, rectangular, light gray cup
+
+## Appearance
+
+- **Primary color**: light gray
+- **Colors**: gray (55%), light gray (45%)
+- **Shape**: rectangular (circularity=0.46, solidity=0.85)
+- **Size**: small (4896 px)
+
+## Detection
+
+- **Class**: cup
+- **Source**: amg
+- **Confirmed by detector**: True
+- **Confidence**: 0.608
+
+## Lifecycle
+
+- **First seen**: frame 0
+- **Last seen**: frame 307
+- **Frames observed**: 298
+- **Final state**: TERMINATED

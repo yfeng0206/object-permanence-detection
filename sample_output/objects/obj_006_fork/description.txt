@@ -1,0 +1,22 @@
+# Object #6: A small, elongated, tan fork
+
+## Appearance
+
+- **Primary color**: tan
+- **Colors**: light gray (57%), gray (43%)
+- **Shape**: elongated (circularity=0.21, solidity=0.66)
+- **Size**: small (6048 px)
+
+## Detection
+
+- **Class**: fork
+- **Source**: amg
+- **Confirmed by detector**: True
+- **Confidence**: 0.945
+
+## Lifecycle
+
+- **First seen**: frame 0
+- **Last seen**: frame 307
+- **Frames observed**: 308
+- **Final state**: TERMINATED

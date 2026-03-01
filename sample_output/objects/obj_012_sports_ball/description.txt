@@ -1,0 +1,23 @@
+# Object #12: A small, rectangular, brown sports ball
+
+## Appearance
+
+- **Primary color**: brown
+- **Colors**: brown (69%), tan (31%)
+- **Shape**: rectangular (circularity=0.69, solidity=0.90)
+- **Size**: small (2016 px)
+
+## Detection
+
+- **Class**: sports ball
+- **Source**: detector
+- **Confirmed by detector**: True
+- **Confidence**: 0.816
+
+## Lifecycle
+
+- **First seen**: frame 84
+- **Last seen**: frame 288
+- **Frames observed**: 61
+- **Final state**: LOST
+- **Disappearance**: ContainedLikely � caused by the small, rectangular, light gray cup (track #9)

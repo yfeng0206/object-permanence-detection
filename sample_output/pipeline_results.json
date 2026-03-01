@@ -1,35 +1,35 @@
 {
   "video": "cgt_frames_0002.mp4",
-  "timestamp": "20260224_150438",
+  "timestamp": "20260228_221517",
   "device": "cpu",
   "total_frames": 308,
-  "elapsed_sec": 14784.33,
-  "fps": 0.0,
+  "elapsed_sec": 5814.47,
   "sam_backend": "sam2",
   "detector": "rtdetr-x",
-  "total_seeds": 11,
+  "total_seeds": 10,
   "seed_frames": [
     0,
     4,
-    76,
-    84
+    84,
+    128
   ],
-  "seeds_from_amg": 7,
+  "seeds_from_amg": 6,
   "seeds_from_detector": 4,
-  "seeds_confirmed": 18,
-  "amg_discarded": 10,
-  "reid_matches": 9,
-  "unique_objects": 11,
-  "raw_tracks": 11,
+  "seeds_confirmed": 16,
+  "amg_discarded": 11,
+  "reid_matches": 0,
+  "unique_objects": 10,
+  "raw_tracks": 10,
   "duplicate_warnings": 0,
-  "temporal_merges_4c": 0,
+  "discovery_iterations": 6,
+  "temporal_merges_4c": 1,
   "posthoc_merges_6": 0,
-  "drift_removals": 0,
+  "drift_removals": 1,
   "config": {
     "sam2_cfg": "configs/sam2.1/sam2.1_hiera_t.yaml",
     "sam2_checkpoint": "sam2.1_hiera_tiny.pt",
     "rtdetr_model": "rtdetr-x.pt",
-    "rtdetr_conf": 0.4,
+    "rtdetr_conf": 0.6,
     "det_stride": 1,
     "det_confirm_frames": 15,
     "dino_model": "dinov2_vits14",
@@ -40,6 +40,7 @@
   "tracks": {
     "0": {
       "class": "cup",
+      "description": "A medium, rectangular, teal cup",
       "first_frame": 0,
       "last_frame": 307,
       "frames_seen": 308,
@@ -56,18 +57,47 @@
         139,
         189
       ],
+      "dominant_color_name": "teal",
+      "dominant_colors": [
+        {
+          "rgb": [
+            67,
+            175,
+            229
+          ],
+          "name": "light blue",
+          "fraction": 0.502
+        },
+        {
+          "rgb": [
+            33,
+            100,
+            147
+          ],
+          "name": "teal",
+          "fraction": 0.498
+        }
+      ],
+      "shape_descriptor": {
+        "shape": "rectangular",
+        "circularity": 0.616,
+        "solidity": 0.865,
+        "aspect_ratio": 0.88
+      },
       "size_category": "medium",
       "area_px": 13516,
       "aspect_ratio": 0.879,
       "matched_lost_track_id": null,
       "reid_confidence": 0,
       "disappearance_reason": null,
+      "disappearance_other_id": null,
       "ignored": false,
       "drifted": false,
       "merged_into": null
     },
     "1": {
       "class": "knife",
+      "description": "A small, elongated, gray knife",
       "first_frame": 0,
       "last_frame": 307,
       "frames_seen": 308,
@@ -84,18 +114,47 @@
         152,
         148
       ],
+      "dominant_color_name": "gray",
+      "dominant_colors": [
+        {
+          "rgb": [
+            163,
+            159,
+            155
+          ],
+          "name": "tan",
+          "fraction": 0.906
+        },
+        {
+          "rgb": [
+            83,
+            81,
+            78
+          ],
+          "name": "dark gray",
+          "fraction": 0.094
+        }
+      ],
+      "shape_descriptor": {
+        "shape": "elongated",
+        "circularity": 0.254,
+        "solidity": 0.901,
+        "aspect_ratio": 0.29
+      },
       "size_category": "small",
       "area_px": 5904,
       "aspect_ratio": 0.285,
       "matched_lost_track_id": null,
       "reid_confidence": 0,
       "disappearance_reason": null,
+      "disappearance_other_id": null,
       "ignored": false,
       "drifted": false,
       "merged_into": null
     },
     "4": {
       "class": "potted plant",
+      "description": "A large, irregular, olive potted plant",
       "first_frame": 0,
       "last_frame": 307,
       "frames_seen": 308,
@@ -112,46 +171,47 @@
         128,
         56
       ],
+      "dominant_color_name": "olive",
+      "dominant_colors": [
+        {
+          "rgb": [
+            73,
+            104,
+            32
+          ],
+          "name": "dark gray",
+          "fraction": 0.68
+        },
+        {
+          "rgb": [
+            161,
+            183,
+            108
+          ],
+          "name": "tan",
+          "fraction": 0.32
+        }
+      ],
+      "shape_descriptor": {
+        "shape": "irregular",
+        "circularity": 0.222,
+        "solidity": 0.688,
+        "aspect_ratio": 1.422
+      },
       "size_category": "large",
       "area_px": 59860,
       "aspect_ratio": 1.424,
       "matched_lost_track_id": null,
       "reid_confidence": 0,
       "disappearance_reason": null,
-      "ignored": false,
-      "drifted": false,
-      "merged_into": null
-    },
-    "5": {
-      "class": "bowl",
-      "first_frame": 0,
-      "last_frame": 307,
-      "frames_seen": 308,
-      "state": "TERMINATED",
-      "seed_frame": 0,
-      "mask_area": 7836,
-      "source": "amg",
-      "confirmed_by_detector": true,
-      "det_confidence": 0.512,
-      "has_prototype": true,
-      "embed_count": 62,
-      "dominant_color_rgb": [
-        133,
-        148,
-        137
-      ],
-      "size_category": "medium",
-      "area_px": 11664,
-      "aspect_ratio": 1.0,
-      "matched_lost_track_id": null,
-      "reid_confidence": 0,
-      "disappearance_reason": null,
+      "disappearance_other_id": null,
       "ignored": false,
       "drifted": false,
       "merged_into": null
     },
     "6": {
       "class": "fork",
+      "description": "A small, elongated, tan fork",
       "first_frame": 0,
       "last_frame": 307,
       "frames_seen": 308,
@@ -168,18 +228,47 @@
         160,
         154
       ],
+      "dominant_color_name": "tan",
+      "dominant_colors": [
+        {
+          "rgb": [
+            207,
+            200,
+            194
+          ],
+          "name": "light gray",
+          "fraction": 0.57
+        },
+        {
+          "rgb": [
+            112,
+            105,
+            101
+          ],
+          "name": "gray",
+          "fraction": 0.43
+        }
+      ],
+      "shape_descriptor": {
+        "shape": "elongated",
+        "circularity": 0.206,
+        "solidity": 0.663,
+        "aspect_ratio": 5.758
+      },
       "size_category": "small",
       "area_px": 6048,
       "aspect_ratio": 5.906,
       "matched_lost_track_id": null,
       "reid_confidence": 0,
       "disappearance_reason": null,
+      "disappearance_other_id": null,
       "ignored": false,
       "drifted": false,
       "merged_into": null
     },
     "8": {
       "class": "spoon",
+      "description": "A medium, elongated, light gray spoon",
       "first_frame": 0,
       "last_frame": 307,
       "frames_seen": 308,
@@ -196,18 +285,47 @@
         185,
         180
       ],
+      "dominant_color_name": "light gray",
+      "dominant_colors": [
+        {
+          "rgb": [
+            225,
+            216,
+            211
+          ],
+          "name": "beige",
+          "fraction": 0.627
+        },
+        {
+          "rgb": [
+            141,
+            134,
+            129
+          ],
+          "name": "gray",
+          "fraction": 0.373
+        }
+      ],
+      "shape_descriptor": {
+        "shape": "elongated",
+        "circularity": 0.225,
+        "solidity": 0.58,
+        "aspect_ratio": 4.455
+      },
       "size_category": "medium",
       "area_px": 8385,
       "aspect_ratio": 4.535,
       "matched_lost_track_id": null,
       "reid_confidence": 0,
       "disappearance_reason": null,
+      "disappearance_other_id": null,
       "ignored": false,
       "drifted": false,
       "merged_into": null
     },
     "9": {
       "class": "cup",
+      "description": "A small, rectangular, light gray cup",
       "first_frame": 0,
       "last_frame": 307,
       "frames_seen": 298,
@@ -224,102 +342,47 @@
         176,
         170
       ],
+      "dominant_color_name": "light gray",
+      "dominant_colors": [
+        {
+          "rgb": [
+            154,
+            149,
+            142
+          ],
+          "name": "gray",
+          "fraction": 0.551
+        },
+        {
+          "rgb": [
+            213,
+            213,
+            207
+          ],
+          "name": "light gray",
+          "fraction": 0.449
+        }
+      ],
+      "shape_descriptor": {
+        "shape": "rectangular",
+        "circularity": 0.456,
+        "solidity": 0.847,
+        "aspect_ratio": 0.945
+      },
       "size_category": "small",
       "area_px": 4896,
       "aspect_ratio": 1.059,
       "matched_lost_track_id": null,
       "reid_confidence": 0,
       "disappearance_reason": null,
+      "disappearance_other_id": null,
       "ignored": false,
       "drifted": false,
       "merged_into": null
     },
     "10": {
-      "class": "person",
-      "first_frame": 4,
-      "last_frame": 307,
-      "frames_seen": 270,
-      "state": "TERMINATED",
-      "seed_frame": 4,
-      "mask_area": 18353,
-      "source": "detector",
-      "confirmed_by_detector": true,
-      "det_confidence": 0.894,
-      "has_prototype": true,
-      "embed_count": 54,
-      "dominant_color_rgb": [
-        172,
-        130,
-        110
-      ],
-      "size_category": "large",
-      "area_px": 51051,
-      "aspect_ratio": 1.46,
-      "matched_lost_track_id": null,
-      "reid_confidence": 0,
-      "disappearance_reason": "ExitedFrame",
-      "ignored": false,
-      "drifted": false,
-      "merged_into": null
-    },
-    "11": {
-      "class": "sports ball",
-      "first_frame": 84,
-      "last_frame": 289,
-      "frames_seen": 63,
-      "state": "LOST",
-      "seed_frame": 84,
-      "mask_area": 422,
-      "source": "detector",
-      "confirmed_by_detector": true,
-      "det_confidence": 0.816,
-      "has_prototype": true,
-      "embed_count": 13,
-      "dominant_color_rgb": [
-        142,
-        75,
-        75
-      ],
-      "size_category": "small",
-      "area_px": 2242,
-      "aspect_ratio": 1.553,
-      "matched_lost_track_id": null,
-      "reid_confidence": 0,
-      "disappearance_reason": "CoveredBy",
-      "ignored": false,
-      "drifted": false,
-      "merged_into": null
-    },
-    "12": {
-      "class": "spoon",
-      "first_frame": 76,
-      "last_frame": 307,
-      "frames_seen": 189,
-      "state": "TERMINATED",
-      "seed_frame": 76,
-      "mask_area": 509,
-      "source": "detector",
-      "confirmed_by_detector": true,
-      "det_confidence": 0.462,
-      "has_prototype": true,
-      "embed_count": 38,
-      "dominant_color_rgb": [
-        190,
-        186,
-        181
-      ],
-      "size_category": "small",
-      "area_px": 728,
-      "aspect_ratio": 0.929,
-      "matched_lost_track_id": null,
-      "reid_confidence": 0,
-      "disappearance_reason": "ContainedLikely",
-      "ignored": false,
-      "drifted": false,
-      "merged_into": null
-    },
-    "13": {
       "class": "dining table",
+      "description": "A large, rectangular, dark gray dining table",
       "first_frame": 0,
       "last_frame": 307,
       "frames_seen": 308,
@@ -336,26 +399,225 @@
         79,
         68
       ],
+      "dominant_color_name": "dark gray",
+      "dominant_colors": [
+        {
+          "rgb": [
+            47,
+            47,
+            40
+          ],
+          "name": "dark gray",
+          "fraction": 0.64
+        },
+        {
+          "rgb": [
+            141,
+            141,
+            125
+          ],
+          "name": "gray",
+          "fraction": 0.36
+        }
+      ],
+      "shape_descriptor": {
+        "shape": "rectangular",
+        "circularity": 0.656,
+        "solidity": 0.985,
+        "aspect_ratio": 1.333
+      },
       "size_category": "large",
       "area_px": 306081,
       "aspect_ratio": 1.334,
       "matched_lost_track_id": null,
       "reid_confidence": 0,
       "disappearance_reason": null,
+      "disappearance_other_id": null,
+      "ignored": false,
+      "drifted": false,
+      "merged_into": null
+    },
+    "11": {
+      "class": "person",
+      "description": "A large, irregular, gray person",
+      "first_frame": 4,
+      "last_frame": 307,
+      "frames_seen": 279,
+      "state": "TERMINATED",
+      "seed_frame": 4,
+      "mask_area": 12921,
+      "source": "detector",
+      "confirmed_by_detector": true,
+      "det_confidence": 0.894,
+      "has_prototype": true,
+      "embed_count": 56,
+      "dominant_color_rgb": [
+        181,
+        134,
+        111
+      ],
+      "dominant_color_name": "gray",
+      "dominant_colors": [
+        {
+          "rgb": [
+            201,
+            151,
+            125
+          ],
+          "name": "tan",
+          "fraction": 0.661
+        },
+        {
+          "rgb": [
+            146,
+            105,
+            87
+          ],
+          "name": "gray",
+          "fraction": 0.339
+        }
+      ],
+      "shape_descriptor": {
+        "shape": "irregular",
+        "circularity": 0.303,
+        "solidity": 0.645,
+        "aspect_ratio": 1.085
+      },
+      "size_category": "large",
+      "area_px": 38352,
+      "aspect_ratio": 1.085,
+      "matched_lost_track_id": null,
+      "reid_confidence": 0,
+      "disappearance_reason": "ExitedFrame",
+      "disappearance_other_id": null,
+      "ignored": false,
+      "drifted": false,
+      "merged_into": null
+    },
+    "12": {
+      "class": "sports ball",
+      "description": "A small, rectangular, brown sports ball",
+      "first_frame": 84,
+      "last_frame": 288,
+      "frames_seen": 61,
+      "state": "LOST",
+      "seed_frame": 84,
+      "mask_area": 350,
+      "source": "detector",
+      "confirmed_by_detector": true,
+      "det_confidence": 0.816,
+      "has_prototype": true,
+      "embed_count": 11,
+      "dominant_color_rgb": [
+        159,
+        78,
+        76
+      ],
+      "dominant_color_name": "brown",
+      "dominant_colors": [
+        {
+          "rgb": [
+            144,
+            42,
+            46
+          ],
+          "name": "brown",
+          "fraction": 0.688
+        },
+        {
+          "rgb": [
+            192,
+            152,
+            139
+          ],
+          "name": "tan",
+          "fraction": 0.312
+        }
+      ],
+      "shape_descriptor": {
+        "shape": "rectangular",
+        "circularity": 0.685,
+        "solidity": 0.897,
+        "aspect_ratio": 1.541
+      },
+      "size_category": "small",
+      "area_px": 2016,
+      "aspect_ratio": 1.556,
+      "matched_lost_track_id": null,
+      "reid_confidence": 0,
+      "disappearance_reason": "ContainedLikely",
+      "disappearance_other_id": 9,
+      "ignored": false,
+      "drifted": false,
+      "merged_into": null
+    },
+    "13": {
+      "class": "bowl",
+      "description": "A medium, rectangular, gray bowl",
+      "first_frame": 128,
+      "last_frame": 307,
+      "frames_seen": 180,
+      "state": "TERMINATED",
+      "seed_frame": 128,
+      "mask_area": 11395,
+      "source": "detector",
+      "confirmed_by_detector": true,
+      "det_confidence": 0.849,
+      "has_prototype": true,
+      "embed_count": 36,
+      "dominant_color_rgb": [
+        124,
+        140,
+        120
+      ],
+      "dominant_color_name": "gray",
+      "dominant_colors": [
+        {
+          "rgb": [
+            81,
+            109,
+            86
+          ],
+          "name": "dark gray",
+          "fraction": 0.553
+        },
+        {
+          "rgb": [
+            176,
+            178,
+            161
+          ],
+          "name": "light gray",
+          "fraction": 0.447
+        }
+      ],
+      "shape_descriptor": {
+        "shape": "rectangular",
+        "circularity": 0.607,
+        "solidity": 0.892,
+        "aspect_ratio": 1.039
+      },
+      "size_category": "medium",
+      "area_px": 17024,
+      "aspect_ratio": 1.039,
+      "matched_lost_track_id": null,
+      "reid_confidence": 0,
+      "disappearance_reason": null,
+      "disappearance_other_id": null,
       "ignored": false,
       "drifted": false,
       "merged_into": null
     }
   },
   "event_summary": {
-    "TrackBorn": 11,
-    "TrackLost": 4,
-    "TrackTerminated": 10
+    "TrackBorn": 10,
+    "TrackLost": 3,
+    "TrackReappeared": 2,
+    "TrackTerminated": 9
   },
   "disappearance_reasons": {
     "ExitedFrame": 1,
-    "ContainedLikely": 2,
-    "CoveredBy": 1
+    "ContainedLikely": 2
   },
   "events": [
     {
@@ -379,12 +641,6 @@
     {
       "event": "TrackBorn",
       "frame": 0,
-      "track_id": 5,
-      "class": "bowl"
-    },
-    {
-      "event": "TrackBorn",
-      "frame": 0,
       "track_id": 6,
       "class": "fork"
     },
@@ -403,152 +659,152 @@
     {
       "event": "TrackBorn",
       "frame": 0,
-      "track_id": 13,
+      "track_id": 10,
       "class": "dining table"
     },
     {
       "event": "TrackBorn",
       "frame": 4,
-      "track_id": 10,
+      "track_id": 11,
       "class": "person"
     },
     {
       "event": "TrackBorn",
-      "frame": 76,
-      "track_id": 12,
-      "class": "spoon"
-    },
-    {
-      "event": "TrackBorn",
       "frame": 84,
-      "track_id": 11,
+      "track_id": 12,
       "class": "sports ball"
     },
     {
       "event": "TrackLost",
-      "frame": 100,
-      "track_id": 10,
+      "frame": 101,
+      "track_id": 11,
       "class": "person",
       "reason": "ExitedFrame",
       "details": {
         "last_bbox": [
-          469,
+          473,
           0,
-          633,
-          18
+          639,
+          7
         ],
         "velocity": [
-          27.5,
-          -6.0
+          2.0,
+          -5.5
         ],
         "nearby_tracks": [
           0,
+          1,
           4,
-          13
+          9,
+          10,
+          12
         ],
         "color": [
-          133,
-          94,
-          86
+          132,
+          93,
+          85
         ],
         "size": "small"
+      }
+    },
+    {
+      "event": "TrackReappeared",
+      "frame": 104,
+      "track_id": 11,
+      "class": "person",
+      "details": {
+        "lost_at": 101,
+        "gap_frames": 3,
+        "disappearance_reason": "ExitedFrame"
       }
     },
     {
       "event": "TrackLost",
       "frame": 126,
-      "track_id": 11,
+      "track_id": 12,
       "class": "sports ball",
       "reason": "ContainedLikely",
+      "other_track_id": 0,
       "details": {
         "last_bbox": [
           421,
           124,
-          468,
+          469,
           141
         ],
         "velocity": [
-          -3.0,
-          2.0
+          -2.75,
+          3.25
         ],
         "nearby_tracks": [
           0,
           4,
           9,
           10,
-          13
+          11
         ],
         "color": [
-          96,
-          63,
-          69
+          163,
+          79,
+          75
         ],
-        "size": "small"
+        "size": "small",
+        "other_track_id": 0,
+        "other_class": "cup"
       }
     },
     {
-      "event": "TrackLost",
-      "frame": 296,
+      "event": "TrackBorn",
+      "frame": 128,
+      "track_id": 13,
+      "class": "bowl"
+    },
+    {
+      "event": "TrackReappeared",
+      "frame": 255,
       "track_id": 12,
-      "class": "spoon",
-      "reason": "ContainedLikely",
+      "class": "sports ball",
+      "other_track_id": 0,
       "details": {
-        "last_bbox": [
-          374,
-          184,
-          386,
-          195
-        ],
-        "velocity": [
-          2.5,
-          7.0
-        ],
-        "nearby_tracks": [
-          0,
-          9,
-          10,
-          11,
-          13
-        ],
-        "color": [
-          171,
-          162,
-          154
-        ],
-        "size": "small"
+        "lost_at": 126,
+        "gap_frames": 129,
+        "disappearance_reason": "ContainedLikely",
+        "disappearance_other_id": 0,
+        "disappearance_other_class": "cup"
       }
     },
     {
       "event": "TrackLost",
-      "frame": 304,
-      "track_id": 11,
+      "frame": 303,
+      "track_id": 12,
       "class": "sports ball",
-      "reason": "CoveredBy",
+      "reason": "ContainedLikely",
+      "other_track_id": 9,
       "details": {
         "last_bbox": [
-          351,
-          256,
-          408,
-          268
+          355,
+          255,
+          401,
+          266
         ],
         "velocity": [
-          1.5,
-          2.5
+          -1.0,
+          3.5
         ],
         "nearby_tracks": [
           0,
           1,
-          9,
           10,
-          12,
-          13
+          9
         ],
         "color": [
-          142,
-          75,
-          75
+          159,
+          78,
+          76
         ],
-        "size": "small"
+        "size": "small",
+        "other_track_id": 9,
+        "other_class": "cup"
       }
     },
     {
@@ -572,12 +828,6 @@
     {
       "event": "TrackTerminated",
       "frame": 307,
-      "track_id": 5,
-      "class": "bowl"
-    },
-    {
-      "event": "TrackTerminated",
-      "frame": 307,
       "track_id": 6,
       "class": "fork"
     },
@@ -597,19 +847,21 @@
       "event": "TrackTerminated",
       "frame": 307,
       "track_id": 10,
+      "class": "dining table"
+    },
+    {
+      "event": "TrackTerminated",
+      "frame": 307,
+      "track_id": 11,
       "class": "person"
     },
     {
       "event": "TrackTerminated",
       "frame": 307,
-      "track_id": 12,
-      "class": "spoon"
-    },
-    {
-      "event": "TrackTerminated",
-      "frame": 307,
       "track_id": 13,
-      "class": "dining table"
+      "class": "bowl"
     }
-  ]
+  ],
+  "video_fps": 30.01,
+  "processing_fps": 0.1
 }

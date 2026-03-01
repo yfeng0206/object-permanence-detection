@@ -1,0 +1,22 @@
+# Object #8: A medium, elongated, light gray spoon
+
+## Appearance
+
+- **Primary color**: light gray
+- **Colors**: beige (63%), gray (37%)
+- **Shape**: elongated (circularity=0.23, solidity=0.58)
+- **Size**: medium (8385 px)
+
+## Detection
+
+- **Class**: spoon
+- **Source**: amg
+- **Confirmed by detector**: True
+- **Confidence**: 0.958
+
+## Lifecycle
+
+- **First seen**: frame 0
+- **Last seen**: frame 307
+- **Frames observed**: 308
+- **Final state**: TERMINATED

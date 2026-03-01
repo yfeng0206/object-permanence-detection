@@ -1,0 +1,52 @@
+{
+  "track_id": 8,
+  "class_name": "spoon",
+  "description": "A medium, elongated, light gray spoon",
+  "state": "TERMINATED",
+  "source": "amg",
+  "confirmed_by_detector": true,
+  "det_confidence": 0.958,
+  "dominant_color_rgb": [
+    193,
+    185,
+    180
+  ],
+  "dominant_color_name": "light gray",
+  "dominant_colors": [
+    {
+      "rgb": [
+        225,
+        216,
+        211
+      ],
+      "name": "beige",
+      "fraction": 0.627
+    },
+    {
+      "rgb": [
+        141,
+        134,
+        129
+      ],
+      "name": "gray",
+      "fraction": 0.373
+    }
+  ],
+  "shape_descriptor": {
+    "shape": "elongated",
+    "circularity": 0.225,
+    "solidity": 0.58,
+    "aspect_ratio": 4.455
+  },
+  "size_category": "medium",
+  "area_px": 8385,
+  "mask_area": 3888,
+  "first_frame": 0,
+  "last_frame": 307,
+  "frames_seen": 308,
+  "disappearance_reason": null,
+  "disappearance_other_id": null,
+  "matched_lost_track_id": null,
+  "reid_confidence": 0,
+  "merged_into": null
+}

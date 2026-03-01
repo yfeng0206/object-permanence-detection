@@ -1,0 +1,52 @@
+{
+  "track_id": 0,
+  "class_name": "cup",
+  "description": "A medium, rectangular, teal cup",
+  "state": "TERMINATED",
+  "source": "amg",
+  "confirmed_by_detector": true,
+  "det_confidence": 0.889,
+  "dominant_color_rgb": [
+    50,
+    139,
+    189
+  ],
+  "dominant_color_name": "teal",
+  "dominant_colors": [
+    {
+      "rgb": [
+        67,
+        175,
+        229
+      ],
+      "name": "light blue",
+      "fraction": 0.502
+    },
+    {
+      "rgb": [
+        33,
+        100,
+        147
+      ],
+      "name": "teal",
+      "fraction": 0.498
+    }
+  ],
+  "shape_descriptor": {
+    "shape": "rectangular",
+    "circularity": 0.616,
+    "solidity": 0.865,
+    "aspect_ratio": 0.88
+  },
+  "size_category": "medium",
+  "area_px": 13516,
+  "mask_area": 8869,
+  "first_frame": 0,
+  "last_frame": 307,
+  "frames_seen": 308,
+  "disappearance_reason": null,
+  "disappearance_other_id": null,
+  "matched_lost_track_id": null,
+  "reid_confidence": 0,
+  "merged_into": null
+}
